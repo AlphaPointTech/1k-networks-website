@@ -1,0 +1,35 @@
+{
+  "name": "1knetworks",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "deploy": "next build && next export && firebase deploy"
+  },
+  "dependencies": {
+    "@material-ui/core": "^4.11.0",
+    "@material-ui/lab": "^4.0.0-alpha.56",
+    "@turf/bbox": "^6.0.1",
+    "@turf/turf": "^5.1.6",
+    "axios": "^0.20.0",
+    "dotenv": "^8.2.0",
+    "html-react-parser": "^0.13.0",
+    "next": "9.5.2",
+    "notistack": "^1.0.0",
+    "react": "16.13.1",
+    "react-dom": "16.13.1",
+    "react-icons": "^3.11.0",
+    "react-map-gl": "^5.2.7",
+    "react-reveal": "^1.2.2",
+    "react-slick": "^0.27.10",
+    "sass": "^1.32.6",
+    "slick-carousel": "^1.8.1",
+    "styled-components": "^5.1.1",
+    "swiper": "^6.4.11"
+  },
+  "devDependencies": {
+    "babel-plugin-styled-components": "^1.11.1"
+  }
+}

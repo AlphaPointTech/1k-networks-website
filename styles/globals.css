@@ -1,0 +1,47 @@
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/*
+ | - MUI Base Stylings
+ */
+.MuiInputBase-input {
+  height: 1.3rem;
+}
+.MuiOutlinedInput-input {
+  padding: 18.5px 14px 11px !important;
+}
+
+/*
+ | - Testimonial Slider
+ */
+.slick-list {
+  overflow: hidden !important;
+}
+.slick-dots {
+  bottom: -35px !important;
+}
+.slick-dots li button:before {
+  font-size: 12px !important;
+}
+.slick-dots li.slick-active button:before {
+  color: #f68410 !important;
+}
